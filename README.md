@@ -1,9 +1,11 @@
-# Drive failure baseline
+# Predicting hard drive failures before they happen
 
-Predict which hard drives will fail in the coming week from their daily
-SMART readings, and measure it fairly. Built on the public
-[Backblaze Drive Stats dataset](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data)
-(2023 Q4 – 2026 Q3, 417,169 data hard drives, 13,574 failures).
+Hard drives report daily health readings about themselves (called SMART
+data). This project uses those readings to predict which drives will fail
+in the coming week, so they can be replaced before data is lost. It tests
+this fairly on public data from 417,169 hard drives in Backblaze's data
+centres, 13,574 of which failed between October 2023 and September 2026
+([Backblaze Drive Stats](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data)).
 
 **Licence:** Apache-2.0 ([`LICENSE`](LICENSE)). **Data:** public; no
 account, key or agreement needed.

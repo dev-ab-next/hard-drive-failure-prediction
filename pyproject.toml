@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "drive-failure-baseline"
+name = "hard-drive-failure-prediction"
 version = "1.0.0"
 description = "Open, leak-free baseline for rare hard-drive failure prediction on the Backblaze Drive Stats dataset"
 readme = "README.md"
