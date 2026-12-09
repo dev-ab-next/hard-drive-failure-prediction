@@ -9,6 +9,7 @@ centres, 13,574 of which failed between October 2023 and September 2026
 
 **Licence:** Apache-2.0 ([`LICENSE`](LICENSE)). **Data:** public; no
 account, key or agreement needed.
+**Zenodo Record** 10.5281/zenodo.24991160
 
 The repository holds:
 
